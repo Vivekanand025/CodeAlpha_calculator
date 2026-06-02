@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.calculator {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 350px;
+}
+.calculator .display {
+    width: 100%;
+    height: 50px;
+    background-color: #333;
+    color: white;
+    text-align: right;
+    font-size: 24px;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+.calculator .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+.calculator button {
+    padding: 20px;
+    font-size: 18px;
+    background-color: #007BFF;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.calculator button:hover {
+    background-color: #0056b3;
+}
+.calculator button:active {
+    background-color: #0041a3;
+}
+.calculator .operator {
+    background-color: #F0AD4E;
+}
+.calculator .operator:hover {
+    background-color: #ec971f;
+}
+.calculator .special {
+    background-color: #d9534f;
+}
+.calculator .special:hover {
+    background-color: #c9302c;
+}
+.calculator .advanced {
+    background-color: #5bc0de;
+}
+.calculator .advanced:hover {
+    background-color: #31b0d5;
+}

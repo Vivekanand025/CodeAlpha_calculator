@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="calculator">
+    <div class="display" id="display">0</div>
+    <div class="buttons">
+        <!-- First row -->
+        <button class="special" onclick="clearDisplay()">C</button>
+        <button class="special" onclick="deleteDigit()">DEL</button>
+        <button class="operator" onclick="inputOperator('%')">%</button>
+        <button class="operator" onclick="inputOperator('/')">/</button>
+        
+        <!-- Second row -->
+        <button onclick="inputDigit(7)">7</button>
+        <button onclick="inputDigit(8)">8</button>
+        <button onclick="inputDigit(9)">9</button>
+        <button class="operator" onclick="inputOperator('*')">*</button>
+        
+        <!-- Third row -->
+        <button onclick="inputDigit(4)">4</button>
+        <button onclick="inputDigit(5)">5</button>
+        <button onclick="inputDigit(6)">6</button>
+        <button class="operator" onclick="inputOperator('-')">-</button>
+        
+        <!-- Fourth row -->
+        <button onclick="inputDigit(1)">1</button>
+        <button onclick="inputDigit(2)">2</button>
+        <button onclick="inputDigit(3)">3</button>
+        <button class="operator" onclick="inputOperator('+')">+</button>
+        
+        <!-- Fifth row -->
+        <button onclick="inputDigit(0)">0</button>
+        <button onclick="inputDecimal()">.</button>
+        <button class="advanced" onclick="calculateAdvanced('sqrt')">√</button>
+        <button class="operator" onclick="calculate()">=</button>
+
+        <!-- Advanced row -->
+        <button class="advanced" onclick="calculateAdvanced('sin')">sin</button>
+        <button class="advanced" onclick="calculateAdvanced('cos')">cos</button>
+        <button class="advanced" onclick="calculateAdvanced('tan')">tan</button>
+        <button class="advanced" onclick="calculateAdvanced('pow')">x^y</button>
+    </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
